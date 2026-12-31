@@ -19,6 +19,8 @@ button,input,textarea{font:inherit;color:inherit}button{cursor:pointer;touch-act
 .dr{display:flex;flex-wrap:wrap;gap:3px 16px;margin-top:8px;font-size:16px}.dr a{color:#6fd3ec;font-weight:700;display:inline-block;min-height:32px;line-height:32px}
 .pr{padding:9px 0;border-top:1px solid #2e4c58;display:flex;align-items:center;gap:10px;width:100%;background:none;border-width:1px 0 0;text-align:start;min-height:50px}.pr .m{overflow-wrap:anywhere}
 .ps{display:flex;gap:9px;overflow-x:auto;padding-bottom:3px}.ps>div{position:relative;flex:none}.ps img{height:176px;max-width:80vw;border-radius:15px;display:block;object-fit:cover;background:#0b1a20}.ps button{position:absolute;top:7px;inset-inline-end:7px;width:42px;height:42px;border-radius:50%;border:0;background:#000a;color:#fff;font-size:19px}
+.mn{width:56px;height:56px;border-radius:10px;object-fit:cover;background:#0b1a20;flex:none;display:grid;place-items:center;color:#6f8d97}
+.dp{display:grid;grid-template-columns:1fr auto;gap:9px}.dp .bt{min-height:52px;font-size:17px}.dp .bt.q{width:auto;padding-inline:16px}.dc .ps img{height:120px}
 .cam{min-height:176px;border:2px dashed #4b7886;border-radius:17px;background:#13272f;width:100%;display:grid;place-items:center;align-content:center;gap:9px;font-weight:700;font-size:19px}
 .ft{position:sticky;bottom:0;background:linear-gradient(#10232b00,#10232b 16px);padding:20px 0 calc(14px + env(safe-area-inset-bottom));margin-top:auto;display:grid;gap:10px}
 .msg{border-radius:13px;padding:11px 14px;background:#4a2a26;border:1px solid #a5564a;font-weight:700}.msg.i{background:#3d3420;border-color:#957532}.msg.g{background:#173c2a;border-color:#2f8a58}
@@ -26,4 +28,4 @@ button,input,textarea{font:inherit;color:inherit}button{cursor:pointer;touch-act
 #ov{position:fixed;inset:0;background:#0a171c;z-index:9;display:flex;flex-direction:column;padding:calc(14px + env(safe-area-inset-top)) 16px calc(16px + env(safe-area-inset-bottom));gap:12px}#ov video{flex:1;min-height:0;width:100%;object-fit:cover;border-radius:18px;background:#000}
 #dl{position:fixed;inset:0;z-index:10;background:#0a171cd9;display:grid;place-items:center;padding:18px}#dl>div{background:#1c343e;border:1px solid #41636e;border-radius:20px;padding:20px;width:100%;max-width:420px;display:grid;gap:12px;white-space:pre-line}#dl b{font-size:20px}
 :focus-visible{outline:3px solid #8fdcec;outline-offset:2px}@media(min-width:561px){#app{padding-inline:22px}}
-</style></head><body><main id="app"></main><input id="cam" type="file" accept="image/*" capture="environment" hidden><script src="app.js"></script></body></html>
+</style></head><body><main id="app"></main><input id="cam" type="file" accept="image/*" capture="environment" hidden><input id="pick" type="file" accept="image/*" multiple hidden><script src="app.js"></script></body></html>
